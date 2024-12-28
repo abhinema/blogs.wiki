@@ -1,1 +1,1 @@
-- [AI-ML](./AI-ML/AI-ML_Index.md)
+- [AI-ML](https://github.com/abhinema/blogs/blob/main/AI-ML/AI-ML_Index.md)
